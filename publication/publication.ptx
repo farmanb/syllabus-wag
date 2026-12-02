@@ -27,6 +27,6 @@
 
   <html favicon="simple">
     <brandlogo url="https://latech.edu" source="images/logo.png"/>
-    <css theme="boulder" primary-color="#0A3254" primary-color-dark="#D9705A"/> <!-- Vintage Tech blue main color; lightened Vintage Tech red for dark mode, to meet the contrast check -->
+    <css theme="boulder" primary-color="#0A3254" primary-color-dark="#69B3E7"/> <!-- Vintage Tech blue main color; Tech blue for dark mode -->
   </html>
 </publication>

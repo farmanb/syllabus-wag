@@ -59,7 +59,7 @@ A few values are hard-coded rather than drawn from `course-vars.xml`. Change the
 - [`source/frontmatter.ptx`](source/frontmatter.ptx) — copyright holder and years.
 - [`source/docinfo.ptx`](source/docinfo.ptx) — the brand logo and the URL it links to.
 - [`assets/images/`](assets/images) — the Louisiana Tech logos, including `logo.png` referenced by `docinfo.ptx`.
-- [`publication/publication.ptx`](publication/publication.ptx) — the HTML theme and its primary colors (currently the `boulder` theme in Louisiana Tech blue and red).
+- [`publication/publication.ptx`](publication/publication.ptx) — the HTML theme and its primary colors (currently the `boulder` theme in Louisiana Tech blues).
 
 ## Building
 
